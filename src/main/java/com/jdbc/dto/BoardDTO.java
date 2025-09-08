@@ -1,7 +1,9 @@
 package com.jdbc.dto;
 
 public class BoardDTO {
-	
+
+	//asdasdasd
+	//asdasdasda
 	private int num;
 	private String name;
 	private String pwd;
